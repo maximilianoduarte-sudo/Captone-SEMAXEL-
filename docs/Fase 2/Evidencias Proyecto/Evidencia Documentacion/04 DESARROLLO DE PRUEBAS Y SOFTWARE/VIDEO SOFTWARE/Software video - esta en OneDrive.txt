@@ -1,0 +1,2 @@
+El video "Software video.mp4" (172 MB) no esta en el repositorio porque GitHub no acepta archivos de mas de 100 MB.
+Esta en la carpeta OneDrive del equipo: Captone (semaxel)/Fase 2/Evidencias Proyecto/Evidencia Documentacion/04 DESARROLLO DE PRUEBAS Y SOFTWARE/VIDEO SOFTWARE/
