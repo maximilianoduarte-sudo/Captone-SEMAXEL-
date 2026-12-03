@@ -40,7 +40,7 @@ Captone-SEMAXEL-/
 ├── api/               # API REST para la app móvil
 ├── app-movil/         # App Android del técnico
 ├── scripts/           # Scripts para instalar, levantar y apagar todo (Windows)
-├── docs/              # Documentación del proyecto
+├── docs/              # Evidencias del Capstone (Fase 1, 2 y 3)
 ├── templates/         # Plantillas globales
 ├── static/            # CSS, JS, Bootstrap, Chart.js
 ├── manage.py
@@ -128,10 +128,10 @@ emulador.
 - **Python 3.10 o superior** y **Git**.
 - **MySQL 8**: el instalador oficial (servicio `MySQL80`) o el ZIP portable,
   como en el equipo de pruebas (ver la
-  [Guía del servidor de pruebas](docs/Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/11%20APP%20MOVIL/Guia_Servidor_Pruebas.md)).
+  [Guía del servidor de pruebas](https://github.com/maximilianoduarte-sudo/Captone-SEMAXEL-/blob/feature/app-movil/docs/Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/11%20APP%20MOVIL/Guia_Servidor_Pruebas.md)).
 - **Solo para la app móvil:** Android Studio, o JDK 21 + SDK de Android 35 +
   un emulador (ver la
-  [Guía del entorno de desarrollo](docs/Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/11%20APP%20MOVIL/Guia_Entorno_Desarrollo.md)).
+  [Guía del entorno de desarrollo](https://github.com/maximilianoduarte-sudo/Captone-SEMAXEL-/blob/feature/app-movil/docs/Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/11%20APP%20MOVIL/Guia_Entorno_Desarrollo.md)).
 
 ### Pasos
 
@@ -223,7 +223,7 @@ La `SECRET_KEY` se genera con
 
 Las contraseñas nunca se escriben en Git. Qué datos crea el entorno de QA y
 los casos de prueba manuales están en la
-[Guía de pruebas QA](docs/Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/11%20APP%20MOVIL/Guia_Pruebas_QA.md).
+[Guía de pruebas QA](https://github.com/maximilianoduarte-sudo/Captone-SEMAXEL-/blob/feature/app-movil/docs/Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/11%20APP%20MOVIL/Guia_Pruebas_QA.md).
 
 ## Direcciones
 
@@ -255,9 +255,10 @@ cd app-movil; .\gradlew.bat testDebugUnitTest     # app móvil
 
 ## Documentación
 
-La documentación del proyecto está en `docs/`. La de la app móvil y el
-servidor de pruebas está en
-[`docs/Fase 2/.../11 APP MOVIL/`](docs/Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/11%20APP%20MOVIL/):
+En `docs/` están las evidencias del Capstone (Fase 1, 2 y 3), las mismas
+de la carpeta de OneDrive del equipo. La documentación técnica de la app
+móvil y del servidor de pruebas está en la rama `feature/app-movil`, en
+[`docs/Fase 2/.../11 APP MOVIL/`](https://github.com/maximilianoduarte-sudo/Captone-SEMAXEL-/tree/feature/app-movil/docs/Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/11%20APP%20MOVIL/):
 
 - **Bitácora de la app móvil:** el paso a paso de cómo se construyó.
 - **Guía de la API:** los endpoints que usa la app.

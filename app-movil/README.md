@@ -2,11 +2,11 @@
 
 App nativa para el técnico de terreno de SEMAXEL. Consume la API REST del
 servidor Django (`/api/v1/`), documentada en
-[`docs/.../11 APP MOVIL/Guia_API_App_Movil.md`](../docs/Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/11%20APP%20MOVIL/Guia_API_App_Movil.md).
+[`docs/.../11 APP MOVIL/Guia_API_App_Movil.md`](https://github.com/maximilianoduarte-sudo/Captone-SEMAXEL-/blob/feature/app-movil/docs/Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/11%20APP%20MOVIL/Guia_API_App_Movil.md).
 El paso a paso de cómo se construyó está en la
-[bitácora](../docs/Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/11%20APP%20MOVIL/Bitacora_App_Movil.md)
+[bitácora](https://github.com/maximilianoduarte-sudo/Captone-SEMAXEL-/blob/feature/app-movil/docs/Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/11%20APP%20MOVIL/Bitacora_App_Movil.md)
 y la preparación del equipo, en la
-[guía del entorno](../docs/Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/11%20APP%20MOVIL/Guia_Entorno_Desarrollo.md).
+[guía del entorno](https://github.com/maximilianoduarte-sudo/Captone-SEMAXEL-/blob/feature/app-movil/docs/Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/11%20APP%20MOVIL/Guia_Entorno_Desarrollo.md).
 
 ## Qué hace
 
